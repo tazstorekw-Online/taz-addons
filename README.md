@@ -4,70 +4,81 @@ Addons for Warhammer Online: Return of Reckoning, by Taz.
 
 ## Taz Multi Circle
 
-Circles on the ground around you, so you see distances instead of guessing. Every class has its own circles, its own pictures and its own pointer with the feet written inside.
+This addon draws circles on the ground around you. The circle shows how far your skills go.
 
-**[Download Taz-Multi-Circle.zip](https://github.com/tazstorekw-Online/taz-addons/raw/main/Taz-Multi-Circle.zip)** (version 3.4)
+**[Download Taz-Multi-Circle.zip](https://github.com/tazstorekw-Online/taz-addons/raw/main/Taz-Multi-Circle.zip)** (version 3.5)
 
 ![Pointers of all classes](taz-pointers.png)
 
-### Why use it
+### Why use it?
 
-In a big battle, with all effects on and the graphics of the new client, it is hard to judge distance. The circles stay easy to see, so you can move and kite freely and still know who is in range.
+In a big fight there are many effects on the screen, also in the new client. It is hard to see how far away a player is. The circle is easy to see. You can move and kite, and you still know who is close enough.
 
-**Damage:** see how far your AoE reaches. An enemy inside the circle can be hit, so you know when to strike and when to step closer.
-
-**Tanks:** see your guard range. Keep the damage dealer you guard inside the circle while you both move.
-
-**Healers:** two circles are on by default, 150 ft for single target heals and 100 ft for group heals. If the player you want to heal is outside the group heal circle, hold the group heal and move closer first.
+- **DPS:** see how far your AoE goes. Enemy inside the circle = you can hit him.
+- **Tank:** see how far your guard goes. Keep your friend inside the circle.
+- **Healer:** see how far your heals go. Friend outside the group heal circle = the group heal does not reach him. Move closer first.
 
 ### How to use it
 
-1. **Just play.** The circle of your class appears by itself. For many classes it also follows your mastery.
-2. **Look for the arrows.** Every circle has pointers with the distance written inside. They mark the edge: your range ends there.
-3. **Type `/myring`** to open the window. Add a second circle, change the look, and turn anything on or off.
+1. **Play.** Your circle comes by itself.
+2. **Look at the arrows.** The number in the arrow is the distance. Your skill ends at the arrows.
+3. **Type `/myring`.** A window opens. There you can change everything.
 
-### What you see from the start
+### New in version 3.5
 
-| Class | Circle |
+- **CHANNEL HEAL circle** for Warrior Priest and Disciple of Khaine. If you have the skill (Martyr's Blessing or Khaine's Refreshment), the circle comes by itself. It is 25 ft. Friends inside get the heal.
+- **Make any circle bigger or smaller.** Type `/myring` and press **-** or **+** next to the circle. This works for every class.
+
+### Which circle do I get?
+
+| Class | Circles |
 |---|---|
-| Tanks | GUARD LIMIT, 30 ft. Green = the one you guard is in reach, red = too far |
-| Healers | Two circles in two colours: GROUP HEAL CIRCLE 100 ft and SINGLE TARGET CIRCLE 150 ft |
-| Melee damage | AOE LIMIT, 25 ft: how far the blows reach that need no target |
-| Ranged damage | The one of your mastery, see below |
-| Magus, Engineer | The circles of your mastery path, and the bonus range of your pet or turret |
+| Tanks | Guard, 30 ft. Green = guard works. Red = too far |
+| Healers | Two circles: group heal 100 ft, single target heal 150 ft |
+| Warrior Priest, Disciple with the channel heal | Three circles: 100 ft, 150 ft and channel heal 25 ft |
+| Melee DPS | AoE, 25 ft |
+| Ranged DPS | See the next table |
+| Magus, Engineer | 100, 65 or 40 ft, and one more circle for the pet or turret |
 
-### Your mastery decides
+Some classes get another circle when they change their mastery (spec):
 
 | Class | Mastery and circle |
 |---|---|
-| Squig Herder | Bouncin' 25, Big Shootin' 100, Quick Shootin' 65 ft (80 with the tactic) |
-| Shadow Warrior | Assault 25, Scout 100, Skirmisher 65 ft (80 with the tactic) |
-| Bright Wizard | Conflagration 25, the others 100 ft |
-| Sorceress | Destruction 25, the others 100 ft |
-| Healers | Heal paths: two circles. Damage paths: 100 ft spells or 25 ft AoE |
+| Squig Herder | Bouncin' 25 ft, Big Shootin' 100 ft, Quick Shootin' 65 ft |
+| Shadow Warrior | Assault 25 ft, Scout 100 ft, Skirmisher 65 ft |
+| Bright Wizard | Conflagration 25 ft, the others 100 ft |
+| Sorceress | Destruction 25 ft, the others 100 ft |
+| Healers with a DPS mastery | 100 ft for spells or 25 ft for AoE |
 
-Food, gear, tactics and buffs that raise the range are counted in. The guard circle always stays at 30 ft.
+Do you have food, gear or tactics that give more range? The circle gets bigger by itself. The guard circle stays at 30 ft.
 
-### Make it yours
+### What can I change?
 
-Type `/myring` in the game: a window with switches for everything.
+Type `/myring`:
 
-- three circles of your own at any distance, also around your pet or turret
-- the pictures of any class for each circle
-- the pointer of any class
-- RESTORE DEFAULT puts everything back
+| I want to | Do this |
+|---|---|
+| Turn a circle on or off | Press the ON / OFF button |
+| Make a circle bigger or smaller | Press **-** or **+** |
+| Add my own circle | Choose the feet, then press ON. You can have three |
+| Add a circle around my pet or turret | The same, in the line of the pet |
+| Change how it looks | Open the page **Looks** and click a picture |
+| Go back to the start | Press **RESTORE DEFAULT** |
 
 ![Looks](taz-circles-new.png)
 
 ### Install
 
-1. Unpack the zip and put the folder `TazMultiCircle` into `Interface\AddOns` of your game. If you have an older version, delete its folder first.
-2. Close the game and start it again, so that it finds the new pictures.
-3. Type `/myring`.
+1. Close the game.
+2. Do you have an old version? Delete the old folder `TazMultiCircle`.
+3. Open the zip. Put the folder `TazMultiCircle` into `Interface\AddOns` in your game folder.
+4. Start the game and type `/myring`.
 
-### Needs
+### You also need
 
-- **LibSlash** for the commands and the window. Without it you still get the circles of your class.
-- **TurretRange**, only for the circle around a pet or turret (Magus, Engineer).
+- **LibSlash**, so that `/myring` works.
+- **TurretRange**, only for the pet or turret circle (Magus and Engineer).
 
-Most ranges come from the ability texts and are not all measured in the game yet. If something looks wrong, tell Taz.
+### Something is wrong?
+
+Most distances come from the text of the skills. Not all are tested in the game. Tell Taz your class, your mastery and the number you see.
