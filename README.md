@@ -10,6 +10,22 @@ Circles on the ground around you, so you see distances instead of guessing. Ever
 
 ![Pointers of all classes](taz-pointers.png)
 
+### Why use it
+
+In a big battle, with all effects on and the graphics of the new client, it is hard to judge distance. The circles stay easy to see, so you can move and kite freely and still know who is in range.
+
+**Damage:** see how far your AoE reaches. An enemy inside the circle can be hit, so you know when to strike and when to step closer.
+
+**Tanks:** see your guard range. Keep the damage dealer you guard inside the circle while you both move.
+
+**Healers:** two circles are on by default, 150 ft for single target heals and 100 ft for group heals. If the player you want to heal is outside the group heal circle, hold the group heal and move closer first.
+
+### How to use it
+
+1. **Just play.** The circle of your class appears by itself. For many classes it also follows your mastery.
+2. **Look for the arrows.** Every circle has pointers with the distance written inside. They mark the edge: your range ends there.
+3. **Type `/myring`** to open the window. Add a second circle, change the look, and turn anything on or off.
+
 ### What you see from the start
 
 | Class | Circle |
