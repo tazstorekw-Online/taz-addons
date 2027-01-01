@@ -6,7 +6,7 @@ Draws circles on the ground. They show how far your skills go.
 
 ## [⬇ Download Taz-Multi-Circle.zip](https://github.com/tazstorekw-Online/taz-addons/raw/main/Taz-Multi-Circle/Taz-Multi-Circle.zip)
 
-Version 3.8, by Taz
+Version 4.0, by Taz
 
 ![Circles of the Magus](magus-circles.jpg)
 
@@ -29,6 +29,15 @@ In a big fight there are many effects on the screen, also in the new client. It 
 1. **Play.** Your circle comes by itself.
 2. **Look at the arrows.** The number in the arrow is the distance. Your skill ends at the arrows.
 3. **Type `/myring`.** A window opens. There you can change everything.
+
+### New in version 4.0
+
+![Before and now](new-4.0.jpg)
+
+- **Everything is smaller and finer.** Small pictures, thin lines. You see more of the fight. The distance is the same.
+- **You want it big again?** Type `/myring big`. Type it again for small.
+- **Magus and Engineer: a thin circle around your pet or turret.** It has the colour of the pet. Yellow = you only get the small bonus. Red = no bonus.
+- **You want the old pictures around the pet?** Type `/petring line`.
 
 ### New in version 3.8
 
@@ -92,7 +101,7 @@ One folder: `TazMultiCircle`
 | .lua | 6 | the addon itself |
 | .xml | 2 | its windows |
 | .mod | 1 | tells the game about the addon |
-| .tga | 253 | pictures |
+| .tga | 254 | pictures |
 
 ### Install
 
