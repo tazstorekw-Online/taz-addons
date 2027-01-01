@@ -6,9 +6,9 @@ Shows where your mouse is in a big fight.
 
 ## [⬇ Download Taz-Mouse.zip](https://github.com/tazstorekw-Online/taz-addons/raw/main/Taz-Mouse/Taz-Mouse.zip)
 
-Version 1.0, by Taz
+Version 2.0, by Taz
 
-![The four looks of the mouse mark](taz-mouse.jpg)
+![Looks 1 to 4](taz-mouse.jpg)
 
 ### What does it do?
 
@@ -17,6 +17,16 @@ In a big fight there are many effects on the screen. It is easy to lose the mous
 - **The ring goes with your mouse.** It is always there.
 - **Move the mouse and you find it.** A big ring closes in on the mouse at once.
 - **Clicks work as before.** The ring only shows, it does not catch your click.
+
+### New in version 2.0
+
+- **Outline.** A bright line around the mouse arrow of the game. The arrow changes to a sword, a hand or a bag? The line changes too. Type `/tazmouse 5`.
+- **Five more new looks:** spinning ring, corners, star, comet and waves.
+- **Three new colours:** orange, red and purple.
+
+![The new looks: outline, spinning ring, corners, star, comet, waves](new-2.0.jpg)
+
+The game does not tell an addon which arrow it shows. The addon looks at what is under your mouse. So the outline can sometimes have the wrong shape.
 
 ### Commands
 
@@ -27,7 +37,15 @@ In a big fight there are many effects on the screen. It is easy to lose the mous
 | `/tazmouse 2` | Four blades that point to the mouse |
 | `/tazmouse 3` | Ring with a trail behind it |
 | `/tazmouse 4` | Ring with long lines over the screen |
-| `/tazmouse yellow` | The colour. You can also use white, blue, pink or green |
+| `/tazmouse 5` | Outline of the mouse arrow |
+| `/tazmouse 6` | Spinning ring |
+| `/tazmouse 7` | Four corners |
+| `/tazmouse 8` | Star |
+| `/tazmouse 9` | Comet |
+| `/tazmouse 10` | Waves |
+| `/tazmouse next` | The next look |
+| `/tazmouse outline` | The outline together with any other look |
+| `/tazmouse yellow` | The colour. You can also use white, blue, pink, green, orange, red or purple |
 | `/tazmouse size 56` | How big, from 30 to 140 |
 | `/tazmouse fight` | Only in a fight, or always |
 
@@ -40,7 +58,7 @@ One folder: `TazMouse`
 | .lua | 2 | the addon itself |
 | .mod | 1 | tells the game about the addon |
 | .xml | 1 | its windows |
-| .tga | 6 | pictures |
+| .tga | 12 | pictures |
 
 ### Install
 
@@ -55,4 +73,4 @@ One folder: `TazMouse`
 
 ### Something is wrong?
 
-This addon is new. Tell Taz if something is wrong.
+Version 2.0 is new. Tell Taz if something is wrong. Is the outline wrong? Tell him what was under your mouse.
