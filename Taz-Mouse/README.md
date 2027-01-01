@@ -6,7 +6,7 @@ Shows where your mouse is in a big fight.
 
 ## [⬇ Download Taz-Mouse.zip](https://github.com/tazstorekw-Online/taz-addons/raw/main/Taz-Mouse/Taz-Mouse.zip)
 
-Version 2.1, by Taz
+Version 2.2, by Taz
 
 ![Looks 1 to 4](taz-mouse.jpg)
 
@@ -15,9 +15,13 @@ Version 2.1, by Taz
 In a big fight there are many effects on the screen. It is easy to lose the mouse. This addon puts a bright line around it.
 
 - **The line goes with your mouse.** It is always there. The arrow of the game changes to a sword, a hand or a bag? The line changes too.
-- **Move the mouse and you find it.** A big line closes in on the mouse at once.
+- **It keeps its size.** You want it to grow when you move the mouse fast? Type `/tazmouse grow`. Type it again and it stops.
 - **Clicks work as before.** The addon only shows, it does not catch your click.
 - **You want another look?** There are ten. Type `/tazmouse next`.
+
+### New in version 2.2
+
+- **The outline does not grow any more.** It stays on the mouse and goes with it. `/tazmouse grow` switches the growing on or off, for every look.
 
 ### New in version 2.1
 
@@ -50,6 +54,7 @@ The game does not tell an addon which arrow it shows. The addon looks at what is
 | `/tazmouse 10` | Waves |
 | `/tazmouse next` | The next look |
 | `/tazmouse outline` | The outline together with any other look |
+| `/tazmouse grow` | It grows when you move fast, on or off |
 | `/tazmouse yellow` | The colour. You can also use white, blue, pink, green, orange, red or purple |
 | `/tazmouse size 56` | How big, from 30 to 140 |
 | `/tazmouse fight` | Only in a fight, or always |
@@ -78,4 +83,4 @@ One folder: `TazMouse`
 
 ### Something is wrong?
 
-Version 2.1 is new. Tell Taz if something is wrong. Is the outline wrong? Tell him what was under your mouse.
+Version 2.2 is new. Tell Taz if something is wrong. Is the outline wrong? Tell him what was under your mouse.
