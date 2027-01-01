@@ -6,7 +6,7 @@ Draws circles on the ground. They show how far your skills go.
 
 ## [⬇ Download Taz-Multi-Circle.zip](https://github.com/tazstorekw-Online/taz-addons/raw/main/Taz-Multi-Circle/Taz-Multi-Circle.zip)
 
-Version 4.0, by Taz
+Version 4.1, by Taz
 
 ![Circles of the Magus](magus-circles.jpg)
 
@@ -29,6 +29,10 @@ In a big fight there are many effects on the screen, also in the new client. It 
 1. **Play.** Your circle comes by itself.
 2. **Look at the arrows.** The number in the arrow is the distance. Your skill ends at the arrows.
 3. **Type `/myring`.** A window opens. There you can change everything.
+
+### New in version 4.1
+
+- **The line does not go away any more.** On hills the camera comes very close to you. Then the line was gone, and only the numbers and pictures were there. Now the line stays.
 
 ### New in version 4.0
 
